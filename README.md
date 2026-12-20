@@ -628,6 +628,7 @@ MCP servers for AI and machine learning capabilities.
   Code, Cursor, VS Code and Codex from one matrix | Windows, macOS |
 | 1 | **[vixl](https://github.com/vixl-ai/vixl)** | Local-first Tauri desktop coding agent with BYOK, Ollama / OpenAI-compatible hosts, and MCP (stdio/http/sse) | Windows, macOS, Linux |
 | 2 | **[Volt](https://github.com/LeulAria/VOLT)** | Open-source AI code editor on VS Code core with MCP client support; runs Claude Code, Codex, OpenCode and Kimi over ACP | Windows, macOS, Linux |
+| 3 | **[Ergo](https://github.com/tudor-22/Ergo)** | Local-first desktop AI workspace for chat, coding, deep research and browser automation, with MCP support and local or cloud models | macOS |
 
 ### Mobile Applications
 
